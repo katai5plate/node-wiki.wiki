@@ -18,3 +18,7 @@ root
 ```coffee
 cinst -y heidisql
 ```
+### トラブルシューティング
+#### `Incorrect string value`エラーの解決
+- 文字コード関連の問題。
+- テーブルのオプションの「デフォルトの照合順序」を`utf8_general_ci`に変更。
