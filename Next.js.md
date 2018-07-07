@@ -16,7 +16,14 @@ yarn add next react react-dom
 ```
 3. `./pages/index.js`を作成
 ```jsx
-export default () => <div>Welcome to next.js!</div>
+const Clock = () => (
+    <div>The current time is {
+        `${new Date()}`
+    }.</div>
+);
+export default () => (
+    <Clock />
+);
 ```
 4. 実行
 ```coffee
@@ -24,3 +31,4 @@ yarn dev
 # OR #
 yarn run dev
 ```
+5. [`http://localhost:3000/`にアクセス](http://localhost:3000/)
