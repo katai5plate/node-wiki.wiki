@@ -31,4 +31,4 @@ yarn dev
 # OR #
 yarn run dev
 ```
-5. [http://localhost:3000/にアクセス](http://localhost:3000/)
+5. [http://localhost:3000/ にアクセス](http://localhost:3000/)
