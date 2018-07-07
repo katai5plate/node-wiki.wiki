@@ -33,14 +33,38 @@ yarn run dev
 ```
 5. [http://localhost:3000/ にアクセス](http://localhost:3000/)
 
-# next/link
+# `next/link`で別のページを作る
+- htmlでページを作る感覚をそのままjsに置き換えたような感じ
 ## インポート
 ```js
 import Link from 'next/link'
 ```
-## 使用例
-```html
-<Link href="/profile">
-  <a>Profile</a>
-</Link>
+## pages/index.js
+```diff
++ import Link from 'next/link'
+
+const Clock = () => (
+    <div>The current time is {
+        `${new Date()}`
+    }.</div>
+);
+export default () => (
++    <div>
+        <Clock />
++       <Link href="/page2">
++           <a>Page2</a>
++       </Link>
++    </div>
+);
+```
+## pages/page2.js
+```jsx
+import Link from 'next/link'
+export default () => (
+    <div>
+        <Link href="/">
+            <a>Back</a>
+        </Link>
+    </div>
+);
 ```
