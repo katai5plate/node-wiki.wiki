@@ -65,3 +65,19 @@ npx babel <BEFORE_FILE> --compact=true -o <AFTER_FILE>
   ]
 }
 ```
+
+# gulpfile.js
+- gulpを使用している場合、ソース内にbabelrcの内容を記述することもできる
+```js
+const gulp = require('gulp');
+const babel = require('gulp-babel');
+const babelrc = {
+  presets: ['es2015']
+};
+gulp.task('build', function () {
+  gulp.src(['src/*.js'])
+    .pipe(babel(babelrc))
+    .pipe(gulp.dest('output'));
+});
+gulp.task('default', ['build']);
+```
