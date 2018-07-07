@@ -4,7 +4,7 @@ yarn add -D jest
 ```
 
 # 使い方
-- [チートシート](https://github.com/sapegin/jest-cheat-sheet)
+- [`expect`のチートシート](https://github.com/sapegin/jest-cheat-sheet)
 ```js
 describe('テストシナリオ名', () => {
     const value; // ここで宣言などを行い、定義は各メソッド内で行う
@@ -23,9 +23,11 @@ describe('テストシナリオ名', () => {
     it('テスト名', () => {
         expect('検証値').toBe('期待結果');
     })
+})
+describe.only('唯一実行されるテストシナリオ', () => {
     it.only('唯一実行されるテスト', () => { });
 })
-xdescribe('実行されないテストシナリオ', () => {
+describe.skip('実行されないテストシナリオ', () => {
     it.skip('実行されないテスト', () => { });
 })
 ```
