@@ -1,20 +1,49 @@
 # インストール
-```bat
+```coffee
 yarn -D add babel-cli
 ```
-# 使い方
-```bat
-npx babel <FILE/DIR>
+## 主なプリセット
+```coffee
+yarn -D add babel-preset-env
+yarn -D add babel-preset-es2015
+yarn -D add babel-preset-react
+```
+- 各公式リファレンス：
+  - [env](https://babeljs.io/docs/en/babel-preset-env), [es2015](https://babeljs.io/docs/en/babel-preset-es2015), [react](https://babeljs.io/docs/en/babel-preset-react),
+  - [es2016](https://babeljs.io/docs/en/babel-preset-es2016), [es2017](https://babeljs.io/docs/en/babel-preset-es2017), [latest](https://babeljs.io/docs/en/babel-preset-latest),
+  - [stage-0](https://babeljs.io/docs/en/babel-preset-stage-0), [stage-1](https://babeljs.io/docs/en/babel-preset-stage-1), [stage-2](https://babeljs.io/docs/en/babel-preset-stage-2), [stage-3](https://babeljs.io/docs/en/babel-preset-stage-3)
+  - [flow](https://babeljs.io/docs/en/babel-preset-flow), [minify](https://babeljs.io/docs/en/babel-preset-minify)
 
-:[-d/--out-dir] ディレクトリごとにコンパイル
+## babel-polyfill
+```coffee
+yarn -S add babel-polyfill
+```
+
+# 使い方
+- [公式リファレンス](http://babeljs.io/docs/en/babel-cli/)
+```coffee
+npx babel <FILE/DIR>
+```
+## `-d/--out-dir` ディレクトリごとにコンパイル
+```coffee
 npx babel <BEFORE_DIR> -d <AFTER_DIR>
 npx babel <BEFORE_DIR> --out-dir <AFTER_DIR>
-
-:[-o/--out-file] 単一ファイルの出力を分ける
+```
+## `-o/--out-file` 単一ファイルの出力を分ける
+```coffee
 npx babel <BEFORE_FILE> -o <AFTER_FILE>
 npx babel <BEFORE_FILE> --out-file <AFTER_FILE>
-
-:[-w/--watch] ファイルを監視して自動コンパイル
+```
+## `-w/--watch` ファイルを監視して自動コンパイル
+```coffee
 npx babel <BEFORE_FILE> -w -o <AFTER_FILE>
 npx babel <BEFORE_FILE> --watch -o <AFTER_FILE>
 ```
+## `--compact=true` 圧縮出力
+```coffee
+npx babel <BEFORE_FILE> --compact=true -o <AFTER_FILE>
+```
+
+# .babelrc
+- これをルートに作成することで設定が可能
+## babel
