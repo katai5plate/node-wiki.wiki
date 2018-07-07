@@ -1,15 +1,15 @@
 # 構成
 - 以下に載ってないものに関しては[リファレンスを参照](http://liberty-technology.biz/PublicItems/npm/package.json.html)
-- **太字**は必須項目
+- **太字**は必須項目、<u>下線</u>はよく使う項目。
 
 |ラベル|型|説明|
 |-|-|-|
 |**name**|STRING|モジュール名。importやrequireで利用される。npmでは重複厳禁|
 |**version**|"0.0.0"|バージョン。npmでは重要な項目|
-|dependencies|OBJECT|後述。依存するモジュール情報|
-|devDependencies|OBJECT|後述。開発時にのみ必要なライブラリで、実行時には不要なモジュール情報|
-|main|FILEPATH|require(import)されたとき最初に呼ばれるスクリプトの指定|
-|scripts|OBJECT|後述。`npm run <script>`コマンドで実行するコマンドの定義|
+|<u>dependencies</u>|OBJECT|後述。依存するモジュール情報|
+|<u>devDependencies</u>|OBJECT|後述。開発時にのみ必要なライブラリで、実行時には不要なモジュール情報|
+|<u>main</u>|FILEPATH|require(import)されたとき最初に呼ばれるスクリプトの指定|
+|<u>scripts</u>|OBJECT|後述。`npm run <script>`コマンドで実行するコマンドの定義|
 |description|STRING|モジュール説明。`npm search`に表示される|
 |keywords|STRING[]|`npm search`で使われるタグのようなもの|
 |private|BOOL|非公開かどうか|
