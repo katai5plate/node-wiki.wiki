@@ -1,5 +1,6 @@
 # 基礎
 - [package.json](package.json)
+- [node_modules](node_modules)
 # ライブラリ
 ## 添削系
 - [BABEL](BABEL)
