@@ -32,3 +32,15 @@ yarn dev
 yarn run dev
 ```
 5. [http://localhost:3000/ にアクセス](http://localhost:3000/)
+
+# next/link
+## インポート
+```js
+import Link from 'next/link'
+```
+## 使用例
+```html
+<Link href="/profile">
+  <a>Profile</a>
+</Link>
+```
