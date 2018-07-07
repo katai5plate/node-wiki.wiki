@@ -1,4 +1,4 @@
-# チュートリアル
+# 基礎中の基礎
 1. インストール
 ```coffee
 yarn add next react react-dom
@@ -31,4 +31,4 @@ yarn dev
 # OR #
 yarn run dev
 ```
-5. [`http://localhost:3000/`にアクセス](http://localhost:3000/)
+5. [http://localhost:3000/にアクセス](http://localhost:3000/)
