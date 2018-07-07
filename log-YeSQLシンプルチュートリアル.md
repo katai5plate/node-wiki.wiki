@@ -3,7 +3,7 @@
 1. プロジェクト作成
 ```coffee
 yarn init -y
-yarn add express mysql
+yarn add mysql express
 ```
 2. mysqlを起動
 ```coffee
