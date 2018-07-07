@@ -1,7 +1,3 @@
-# VSCODE
-- `Ctrl+@`でターミナルを表示する
-- `Auto Close Tag`を入れておくと便利
-
 # create-react-app
 ## エラー
 - 'jsx-a11y/href-no-hash' was not found
@@ -92,3 +88,6 @@ class Hello extends React.Component {
 -  var: 'your-name',
 -};
 ```
+# VSCODE
+- `Ctrl+@`でターミナルを表示する
+- `Auto Close Tag`を入れておくと便利
