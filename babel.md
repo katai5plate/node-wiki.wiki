@@ -46,4 +46,22 @@ npx babel <BEFORE_FILE> --compact=true -o <AFTER_FILE>
 
 # .babelrc
 - これをルートに作成することで設定が可能
-## babel
+- [公式リファレンス](http://babeljs.io/docs/en/babelrc/)
+## 単純設定
+```js
+{
+  "presets": ["es2015"]
+}
+```
+## `babel-preset-env`でブラウザ環境を詳細指定
+```js
+{
+  "presets": [
+    ["env", {
+      "targets": {
+        "browsers": ["last 2 versions", "safari >= 7"]
+      }
+    }]
+  ]
+}
+```
