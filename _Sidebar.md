@@ -30,3 +30,4 @@
 - [JSON関連](MV-JSON関連)
 # 作業ログ
 - [win-MySQLセットアップ](log-win-MySQLセットアップ)
+- [YeSQLシンプルチュートリアル](log-YeSQLシンプルチュートリアル)
