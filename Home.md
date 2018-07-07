@@ -4,7 +4,7 @@ Node.jsの知識を中心に、
 
 # WikiのMarkdownをローカルに落とす
 ```coffee
-git clone https://github.com/katai5plate/node-wiki.wiki.git
+git clone "https://github.com/katai5plate/node-wiki.wiki.git"
 ```
 # MarkdownをChromeで読むには
 1. [MarkdownViewer](https://chrome.google.com/webstore/detail/markdown-viewer/ckkdlimhmcjmikdlpkmbgfkaikojcbjk)を入れる
