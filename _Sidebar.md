@@ -15,7 +15,9 @@
 - [nw.js](nw.js)
 # コーディングスキル
 - [非同期処理](非同期処理)
+- [Decorator](Decorator)
 ## [React](React-コーディング)
+- [Decorator](Decorator)
 - [トラブルシューティング](React-トラブルシューティング)
 # CI
 - [TravisCI](TravisCI)
