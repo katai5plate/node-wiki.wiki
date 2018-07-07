@@ -82,7 +82,7 @@ gulp.task('default', ['build']);
 - [公式リファレンス](http://babeljs.io/docs/en/babel-polyfill)
 ## インストール
 ```coffee
-yarn -S add babel-polyfill
+yarn add babel-polyfill
 ```
 ## 使い方
 - 最初に呼び出される最上のソースに以下を追記
