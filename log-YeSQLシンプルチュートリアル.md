@@ -1,5 +1,5 @@
 - 参考記事：[Node.jsとExpressとMySQLの簡単サンプル](https://qiita.com/tiwu_official/items/9ffc8e1fd1173b1a9e40)
-
+# MySQLの値をExpressを使って取得する
 1. プロジェクト作成
 ```coffee
 yarn init -y
