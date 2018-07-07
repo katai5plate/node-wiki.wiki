@@ -14,11 +14,6 @@ yarn -D add babel-preset-react
   - [stage-0](https://babeljs.io/docs/en/babel-preset-stage-0), [stage-1](https://babeljs.io/docs/en/babel-preset-stage-1), [stage-2](https://babeljs.io/docs/en/babel-preset-stage-2), [stage-3](https://babeljs.io/docs/en/babel-preset-stage-3)
   - [flow](https://babeljs.io/docs/en/babel-preset-flow), [minify](https://babeljs.io/docs/en/babel-preset-minify)
 
-## babel-polyfill
-```coffee
-yarn -S add babel-polyfill
-```
-
 # 使い方
 - [公式リファレンス](http://babeljs.io/docs/en/babel-cli/)
 ```coffee
@@ -80,4 +75,19 @@ gulp.task('build', function () {
     .pipe(gulp.dest('output'));
 });
 gulp.task('default', ['build']);
+```
+
+# babel-polyfill
+- 古いブラウザでもある程度動かせるようにする
+- [公式リファレンス](http://babeljs.io/docs/en/babel-polyfill)
+## インストール
+```coffee
+yarn -S add babel-polyfill
+```
+## 使い方
+- 最初に呼び出される最上のソースに以下を追記
+```js
+import "babel-polyfill";
+// または
+require("babel-polyfill");
 ```
