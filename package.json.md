@@ -1,5 +1,6 @@
 # 構成
-以下に載ってないものに関しては[リファレンスを参照](http://liberty-technology.biz/PublicItems/npm/package.json.html)
+- 以下に載ってないものに関しては[リファレンスを参照](http://liberty-technology.biz/PublicItems/npm/package.json.html)
+- **太字**は必須項目
 
 |ラベル|型|説明|
 |-|-|-|
