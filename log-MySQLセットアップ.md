@@ -14,3 +14,7 @@ mysql -u root -p
 # ↓ #
 root
 ```
+## GUIツール`HeidiSQL`を使う
+```coffee
+cinst -y heidisql
+```
