@@ -6,7 +6,7 @@
 |**name**|STRING|モジュール名。importやrequireで利用される。npmでは重複厳禁|
 |**version**|"0.0.0"|バージョン。npmでは重要な項目|
 |dependencies|OBJECT|後述。依存するモジュール情報|
-|devDependencies|OBJECT|後述。依存モジュールのうち、モジュールとして読み込むときに不要なものの情報|
+|devDependencies|OBJECT|後述。開発時にのみ必要なライブラリで、実行時には不要なモジュール情報|
 |main|FILEPATH|require(import)されたとき最初に呼ばれるスクリプトの指定|
 |scripts|OBJECT|後述。`npm run <script>`コマンドで実行するコマンドの定義|
 |description|STRING|モジュール説明。`npm search`に表示される|
@@ -18,9 +18,34 @@
 |license|STRING|ライセンス情報。`MIT`など。[IDリストはここで確認できる](https://spdx.org/licenses/)|
 |bugs|OBJECT|後述。バグの追跡や報告を行うための連絡先|
 |homepage|URL/URI|プロジェクトのWEBサイト|
+|jest|OBJECT|jestの設定。[公式リファレンスを参照](https://deltice.github.io/jest/docs/ja/configuration.html)|
 
 # dependencies
+- 依存するモジュール情報
+- バージョン記述は`^0.0.0`規格
+```js
+{
+  "dependencies": {
+    "モジュール名": "バージョン",
+    "モジュール名": "バージョン",
+    "モジュール名": "バージョン"
+  }
+}
+```
+
 # devDependencies
+- 開発時にのみ必要なライブラリで、実行時には不要なモジュール情報
+- バージョン記述は`^0.0.0`規格
+```js
+{
+  "devDependencies": {
+    "モジュール名": "バージョン",
+    "モジュール名": "バージョン",
+    "モジュール名": "バージョン"
+  }
+}
+```
+
 # scripts
 - `npm run <script>`コマンドで実行するコマンドの定義
 - 以下のラベルは`run`を省略できる
