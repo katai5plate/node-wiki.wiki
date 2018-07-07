@@ -1,1 +1,1 @@
-Welcome to the node-wiki wiki!
+忘れがちなNode.jsの知識について書いていく
