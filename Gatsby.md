@@ -21,3 +21,13 @@ gatsby build
 # or #
 yarn run build
 ```
+# プラグイン
+```coffee
+yarn add gatsby-plugin-catch-links gatsby-plugin-react-helmet gatsby-source-filesystem gatsby-transformer-remark
+gatsyby-plugin-catch-links
+```
+- gatsby-plugin-catch-links
+- gatsby-plugin-react-helmet
+- gatsby-source-filesystem
+- gatsby-transformer-remark
+- atsyby-plugin-catch-links
