@@ -12,8 +12,12 @@ cd <project-name>
 - http://localhost:8000
 ```coffee
 gatsby develop
+# or #
+yarn run develop
 ```
 ## 静的サイトにビルド
 ```coffee
 gatsby build
+# or #
+yarn run build
 ```
