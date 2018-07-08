@@ -23,8 +23,7 @@ yarn run build
 ```
 # プラグイン
 ```coffee
-yarn add gatsby-plugin-catch-links gatsby-plugin-react-helmet gatsby-source-filesystem gatsby-transformer-remark
-gatsyby-plugin-catch-links
+yarn add gatsby-plugin-catch-links gatsby-plugin-react-helmet gatsby-source-filesystem gatsby-transformer-remark gatsby-plugin-catch-links
 ```
 - gatsby-plugin-catch-links
 - gatsby-plugin-react-helmet
