@@ -1,6 +1,9 @@
 # 基礎
+## 構成
 - [package.json](package.json)
 - [node_modules](node_modules)
+## 環境構築
+- [nodebrew](nodebrew)
 # ライブラリ
 ## 添削系
 - [BABEL](BABEL)
