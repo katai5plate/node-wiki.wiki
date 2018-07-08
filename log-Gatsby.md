@@ -7,8 +7,13 @@ npm i -g gatsby-cli
 gatsby new <project-name>
 cd <project-name>
 ```
-# テスト実行
-- localhost:8000
+# コマンド
+## 実行
+- http://localhost:8000
 ```coffee
 gatsby develop
+```
+## 静的サイトにビルド
+```coffee
+gatsby build
 ```
