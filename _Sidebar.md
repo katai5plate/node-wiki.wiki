@@ -4,6 +4,7 @@
 - [node_modules](node_modules)
 ## 環境構築
 - [nodebrew](nodebrew)
+- [nginx](nginx)
 # ライブラリ
 ## 添削系
 - [BABEL](BABEL)
