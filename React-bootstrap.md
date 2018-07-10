@@ -27,6 +27,8 @@ import Layouts from '../index';
 // render内に
 <Layouts />
 ```
+## 公式リファレンス
+- [コンポーネント](https://v4-alpha.getbootstrap.com/components/alerts/)
 
 # react-router-bootstrap
 ## インストール
