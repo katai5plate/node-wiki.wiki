@@ -4,6 +4,7 @@
 yarn add react-bootstrap react-helmet
 ```
 ## 導入例
+- bootstrapの外見部分は同梱していないので別に組み込む必要がある。
 1. `layouts`フォルダを作る。
 2. そのフォルダの中に`index.jsx`を作り以下をコピペ
 ```jsx
@@ -26,6 +27,10 @@ export default () => (
 import Layouts from '../index';
 // render内に
 <Layouts />
+```
+4. bootstrapのコンポーネントを使いたいjsxコードで以下のように宣言
+```jsx
+import { Button } from 'react-bootstrap'
 ```
 ## 使用例
 ```jsx
