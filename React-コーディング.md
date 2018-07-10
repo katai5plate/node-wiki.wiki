@@ -149,8 +149,8 @@ export default class Parent extends React.Component {
 - `import Hoge from ''`にしないといけないものを`import {Hoge} from ''`にしてない？
 ## `Warning: Each child in an array`...
 ### 全文
-1. `Warning: setState(...): Cannot update during an existing state transition (such as within `render`). Render methods should be a pure function of props and state.`
-2. `Warning: Each child in an array or iterator should have a unique "key" prop. Check the render method of `ListView`. See https://fb.me/react-warning-keys for more information.`
+1. `Warning: setState(...): Cannot update during an existing state transition (such as within "render"). Render methods should be a pure function of props and state.`
+2. `Warning: Each child in an array or iterator should have a unique "key" prop. Check the render method of "ListView". See https://fb.me/react-warning-keys for more information.`
 ### 解法
 - render内でループ処理している時
   - コンポーネントに`key`プロパティをつけて、重複しないようにする。`<Hoge key={index}>`
