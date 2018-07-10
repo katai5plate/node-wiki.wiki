@@ -3,9 +3,8 @@
 
 # コンポーネント
 ## HelloWorld
-- Result
 ```html
-Hello, World!
+<h1> Hello, World! </h1>
 ```
 ### `<HelloWorld />`
 - components/HelloWorld/index.js
