@@ -62,4 +62,4 @@ export default () => (
 
 # トラブルシューティング
 ## setIntervalがうまく使えない
-- 例えば `setInterval(this.hoge, 1000)` としている場合は、<br>`setInterval(() => this.plusOne(), 1000)`としてみる。
+- 例えば `setInterval(this.hoge, 1000)` としている場合は、<br>`setInterval(() => this.hoge(), 1000)`としてみる。
