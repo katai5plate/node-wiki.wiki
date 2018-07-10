@@ -142,5 +142,5 @@ export default class Parent extends React.Component {
 # トラブルシューティング
 ## setIntervalやonイベントなどで関数がうまく参照されない
 - 例えば `setInterval(this.hoge, 1000)` としている場合は、<br>`setInterval(() => this.hoge(), 1000)`としてみる。
-## `Element type is invalid: expected a string (for built-in components)`...
+## `Element type is invalid: expected a string`...
 - `import Hoge from ''`にしないといけないものを`import {Hoge} from ''`にしてない？
