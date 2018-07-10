@@ -29,9 +29,19 @@ import Layouts from '../index';
 ```
 ## 使用例
 ```jsx
+import React from 'react';
+import Layouts from '../index';
+
 import { Button } from 'react-bootstrap'
 
-<Button>はろーはろー</Button>
+export default () => (
+    <div>
+        <Layouts />
+
+        <Button>はろーはろー</Button>
+
+    </div>
+);
 ```
 ## 公式リファレンス
 - [コンポーネント](https://v4-alpha.getbootstrap.com/components/alerts/)
