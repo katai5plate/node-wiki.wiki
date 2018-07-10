@@ -143,4 +143,14 @@ export default class Parent extends React.Component {
 ## setIntervalやonイベントなどで関数がうまく参照されない
 - 例えば `setInterval(this.hoge, 1000)` としている場合は、<br>`setInterval(() => this.hoge(), 1000)`としてみる。
 ## `Element type is invalid: expected a string`...
+### 全文
+1. `Uncaught Error: Invariant Violation: Element type is invalid: expected a string (for built-in components) or a class/function (for composite components) but got: object.`
+### 解法
 - `import Hoge from ''`にしないといけないものを`import {Hoge} from ''`にしてない？
+## `Warning: Each child in an array`...
+### 全文
+1. `Warning: setState(...): Cannot update during an existing state transition (such as within `render`). Render methods should be a pure function of props and state.`
+2. `Warning: Each child in an array or iterator should have a unique "key" prop. Check the render method of `ListView`. See https://fb.me/react-warning-keys for more information.`
+### 解法
+- render内でループ処理している時
+  - コンポーネントに`key`プロパティをつけて、重複しないようにする。`<Hoge key={index}>`
