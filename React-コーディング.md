@@ -3,7 +3,7 @@
 - stateは内部スイッチのようなもの。変更されると再レンダリングする。
 - 親がstateを管理していて、子がpropsとして使う
 
-# コンポーネント
+# 書き方
 ## HelloWorld
 ```html
 <h1> Hello, World! </h1>
@@ -108,18 +108,6 @@ export default () => (
 ```
 ### 1秒毎に1つ増やすタイマー処理を作る
 - components/Game.js
-```diff
-    plusOne() {
-        this.setState({ value: this.state.value + 1 });
-    }
-+   componentWillUnmount() {
-+       clearInterval(this.timer);
-+   }
-+   componentDidMount() {
-+       this.timer = setInterval(() => this.plusOne(), 1000);
-+   }
-    render() {
-```
 ```jsx
 import React from 'react';
 import ChocoCounter from '../ChocoCounter';
