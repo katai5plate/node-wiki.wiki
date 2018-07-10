@@ -59,6 +59,96 @@ export default () => (
     <Hello target="World" />
 );
 ```
+## ボタンをクリックして数字を増やすゲーム
+```
+[PUSH ME!]
+
+Number of chocolate: 0
+```
+### まずボタンクリックで数字を増やす
+- components/ChocoCounter.js
+```jsx
+export default props => (
+    <div>
+        <h1>Number of chocolate: {props.value}</h1>
+    </div>
+)
+```
+- components/Game.js
+```jsx
+import React from 'react';
+import ChocoCounter from '../ChocoCounter';
+export default class Parent extends React.Component {
+    constructor() {
+        super();
+        this.state = {
+            value: 0
+        }
+    }
+    plusOne() {
+        this.setState({ value: this.state.value + 1 });
+    }
+    render() {
+        return (
+            <div>
+                <button onClick={() => this.plusOne()}>PUSH ME!</button>
+                <ChocoCounter value={this.state.value} />
+            </div>
+        );
+    }
+}
+```
+- index.js
+```jsx
+import React from 'react';
+import Game from './components/Game';
+export default () => (
+    <Game />
+);
+```
+### 1秒毎に1つ増やすタイマー処理を作る
+- components/Game.js
+```diff
+    plusOne() {
+        this.setState({ value: this.state.value + 1 });
+    }
++   componentWillUnmount() {
++       clearInterval(this.timer);
++   }
++   componentDidMount() {
++       this.timer = setInterval(() => this.plusOne(), 1000);
++   }
+    render() {
+```
+```jsx
+import React from 'react';
+import ChocoCounter from '../ChocoCounter';
+export default class Parent extends React.Component {
+    constructor() {
+        super();
+        this.state = {
+            value: 0
+        }
+    }
+    plusOne() {
+        this.setState({ value: this.state.value + 1 });
+    }
+    componentWillUnmount() {
+        clearInterval(this.timer);
+    }
+    componentDidMount() {
+        this.timer = setInterval(() => this.plusOne(), 1000);
+    }
+    render() {
+        return (
+            <div>
+                <button onClick={() => this.plusOne()}>PUSH ME!</button>
+                <ChocoCounter value={this.state.value} />
+            </div>
+        );
+    }
+}
+```
 
 # トラブルシューティング
 ## setIntervalやonイベントなどで関数がうまく参照されない
