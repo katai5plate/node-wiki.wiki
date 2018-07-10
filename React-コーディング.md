@@ -1,0 +1,59 @@
+# 忘れちゃいけないこと
+- コンポーネント名のイニシャルは必ず**大文字**
+
+# コンポーネント
+## `<HelloWorld />`
+- components/HelloWorld/index.js
+```jsx
+export default props => (
+    <div>
+        <h1>Hello, World!</h1>
+    </div>
+)
+```
+- index.js
+```jsx
+import React from 'react';
+import HelloWorld from './components/HelloWorld';
+export default () => (
+    <HelloWorld />
+);
+```
+- Result
+```html
+Hello, World!
+```
+## `<Hello> World </Hello>`
+- components/Hello/index.js
+```jsx
+export default props => (
+    <div>
+        <h1>Hello, {props.children}!</h1>
+    </div>
+)
+```
+- index.js
+```jsx
+import React from 'react';
+import Hello from './components/Hello';
+export default () => (
+    <Hello>World</Hello>
+);
+```
+## `<Hello target="World" />`
+- components/Hello/index.js
+```jsx
+export default props => (
+    <div>
+        <h1>Hello, {props.target}!</h1>
+    </div>
+)
+```
+- index.js
+```jsx
+import React from 'react';
+import Hello from './components/Hello';
+export default () => (
+    <Hello target="World" />
+);
+```
