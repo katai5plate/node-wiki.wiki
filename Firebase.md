@@ -18,12 +18,12 @@ firebase.initializeApp({
 });
 ```
 ## 機能と各公式リファレンス
- -[`firebase.auth()`](https://firebase.google.com/docs/auth/?authuser=0)
- -[`firebase.storage()`](https://firebase.google.com/docs/storage/?authuser=0)
- -[`firebase.database()`](https://firebase.google.com/docs/database/?authuser=0)
- -[`firebase.firestore()`](https://firebase.google.com/docs/firestore/?authuser=0)
- -[`firebase.messaging()`](https://firebase.google.com/docs/cloud-messaging/?authuser=0)
- -[`firebase.functions()`](https://firebase.google.com/docs/functions/?authuser=0)
+- [`firebase.auth()`](https://firebase.google.com/docs/auth/?authuser=0)
+- [`firebase.storage()`](https://firebase.google.com/docs/storage/?authuser=0)
+- [`firebase.database()`](https://firebase.google.com/docs/database/?authuser=0)
+- [`firebase.firestore()`](https://firebase.google.com/docs/firestore/?authuser=0)
+- [`firebase.messaging()`](https://firebase.google.com/docs/cloud-messaging/?authuser=0)
+- [`firebase.functions()`](https://firebase.google.com/docs/functions/?authuser=0)
 
 # 開発用ローカルWEBサーバー
 ## グローバルインストール
