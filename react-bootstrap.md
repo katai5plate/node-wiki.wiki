@@ -7,7 +7,7 @@ yarn add react-bootstrap react-helmet
 yarn add react-router-bootstrap
 ```
 
-# 導入
+# 導入例
 1. `layouts`フォルダを作る。
 2. そのフォルダの中に`index.jsx`を作り以下をコピペ
 ```jsx
