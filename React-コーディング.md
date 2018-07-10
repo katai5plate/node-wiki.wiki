@@ -61,5 +61,5 @@ export default () => (
 ```
 
 # トラブルシューティング
-## setIntervalがうまく使えない
+## setIntervalやonイベントなどで関数がうまく参照されない
 - 例えば `setInterval(this.hoge, 1000)` としている場合は、<br>`setInterval(() => this.hoge(), 1000)`としてみる。
