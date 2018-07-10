@@ -4,6 +4,16 @@
 ```coffee
 yarn add firebase
 ```
+### 開発用ツールのグローバルインストール
+```coffee
+npm i -g firebase-tools
+```
+## 開発用ツールのコマンド
+```coffee
+firebase login
+# カレントディレクトリのプロジェクトとの紐付け
+firebase init
+```
 ## 導入
 ```js
 import * as firebase from "firebase";
@@ -25,11 +35,8 @@ firebase.initializeApp({
 - [`firebase.messaging()`](https://firebase.google.com/docs/cloud-messaging/?authuser=0)
 - [`firebase.functions()`](https://firebase.google.com/docs/functions/?authuser=0)
 
-# 開発用ローカルWEBサーバー
+# 
 ## グローバルインストール
-```coffee
-npm i -g firebase-tools
-```
 ## 導入
 ```coffee
 # Generate a firebase.json (REQUIRED)
