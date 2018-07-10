@@ -28,7 +28,6 @@
 ## [React](React-コーディング)
 - [Next.js](Next.js)
 - [Decorator](Decorator)
-- [トラブルシューティング](React-トラブルシューティング)
 # CI
 - [TravisCI](TravisCI)
 # ツクールMV
