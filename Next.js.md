@@ -25,6 +25,14 @@ export default () => (
     <Clock />
 );
 ```
+- 実はこうでもいい
+```jsx
+export default () => (
+    <div>The current time is {
+        `${new Date()}`
+    }.</div>
+);
+```
 4. 実行
 ```coffee
 yarn dev
