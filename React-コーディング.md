@@ -153,4 +153,4 @@ export default class Parent extends React.Component {
 2. `Warning: Each child in an array or iterator should have a unique "key" prop. Check the render method of "ListView". See https://fb.me/react-warning-keys for more information.`
 ### 解法
 - render内でループ処理している時
-  - コンポーネントに`key`プロパティをつけて、重複しないようにする。`<Hoge key={index}>`
+  - `<Hoge key={index}>`のように、コンポーネントに`key`プロパティをつけて、重複しないようにする。
