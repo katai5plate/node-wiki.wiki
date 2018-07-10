@@ -1,13 +1,9 @@
-# インストール
+# react-bootstrap
+## インストール
 ```coffee
 yarn add react-bootstrap react-helmet
 ```
-- 必要に応じて
-```coffee
-yarn add react-router-bootstrap
-```
-
-# 導入例
+## 導入例
 1. `layouts`フォルダを作る。
 2. そのフォルダの中に`index.jsx`を作り以下をコピペ
 ```jsx
@@ -30,4 +26,21 @@ export default () => (
 import Layouts from '../index';
 // render内に
 <Layouts />
+```
+
+# react-router-bootstrap
+## インストール
+```coffee
+yarn add react-router-bootstrap
+```
+## 使用例
+### Buttonのhrefがrouterの影響を受けないようにする
+```html
+<Button href="/foo/bar">Foo</Button>
+
+<!-- ↓ -->
+
+<LinkContainer to="/foo/bar">
+  <Button>Foo</Button>
+</LinkContainer>
 ```
