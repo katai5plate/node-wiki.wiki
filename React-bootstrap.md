@@ -27,6 +27,12 @@ import Layouts from '../index';
 // render内に
 <Layouts />
 ```
+## 使用例
+```jsx
+import { Button } from 'react-bootstrap'
+
+<Button>はろーはろー</Button>
+```
 ## 公式リファレンス
 - [コンポーネント](https://v4-alpha.getbootstrap.com/components/alerts/)
 
