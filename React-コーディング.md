@@ -2,7 +2,12 @@
 - コンポーネント名のイニシャルは必ず**大文字**
 
 # コンポーネント
-## `<HelloWorld />`
+## HelloWorld
+- Result
+```html
+Hello, World!
+```
+### `<HelloWorld />`
 - components/HelloWorld/index.js
 ```jsx
 export default props => (
@@ -19,11 +24,7 @@ export default () => (
     <HelloWorld />
 );
 ```
-- Result
-```html
-Hello, World!
-```
-## `<Hello> World </Hello>`
+### `<Hello> World </Hello>`
 - components/Hello/index.js
 ```jsx
 export default props => (
@@ -40,7 +41,7 @@ export default () => (
     <Hello>World</Hello>
 );
 ```
-## `<Hello target="World" />`
+### `<Hello target="World" />`
 - components/Hello/index.js
 ```jsx
 export default props => (
