@@ -5,11 +5,11 @@
 yarn add firebase
 ```
 ## 導入
-```
+```js
 import * as firebase from "firebase";
 ```
 ## イニシャライズ
-```
+```js
 firebase.initializeApp({
   apiKey: "<API_KEY>",
   authDomain: "<PROJECT_ID>.firebaseapp.com",
