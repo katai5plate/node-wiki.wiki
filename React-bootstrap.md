@@ -21,12 +21,32 @@ export default () => (
     />
 );
 ```
+- 囲みたいならこうする
+```jsx
+import React from 'react';
+import Helmet from 'react-helmet';
+export default props => (
+    <div>
+        <Helmet
+            link={[
+                {
+                    rel: 'stylesheet',
+                    href: 'https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css'
+                }
+            ]}
+        />
+        {props.children}
+    </div>
+);
+```
 3. トップとなるjsxコードに以下を追記
 ```jsx
 // 宣言部に
 import Layouts from '../index';
 // render内に
 <Layouts />
+// 囲みたい方を選んだ場合はこれ
+<Layouts></Layouts>
 ```
 4. bootstrapのコンポーネントを使いたいjsxコードで以下のように宣言
 ```jsx
