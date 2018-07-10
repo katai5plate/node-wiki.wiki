@@ -25,12 +25,9 @@ export default () => (
 );
 ```
 3. トップとなるjsxコードに以下を追記
-```diff
-+ import Layouts from '../index';
-export default () => (
-    <div>
-+         <Layouts />
-        <button className="btn btn-primary">はろーはろー</button>
-    </div>
-);
+```jsx
+// 宣言部に
+import Layouts from '../index';
+// render内に
+<Layouts />
 ```
