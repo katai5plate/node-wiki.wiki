@@ -49,7 +49,7 @@ export default () => (
 );
 ```
 ## 公式リファレンス
-- [コンポーネント](https://v4-alpha.getbootstrap.com/components/alerts/)
+- [コンポーネント](https://react-bootstrap.github.io/components/alerts/)
 
 # react-router-bootstrap
 ## インストール
