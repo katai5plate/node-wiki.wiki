@@ -1,6 +1,6 @@
 # 忘れちゃいけないこと
 - コンポーネント名のイニシャルは必ず**大文字**
-- stateは内部スイッチのようなもの
+- stateは内部スイッチのようなもの。変更されると再レンダリングする。
 - 親がstateを管理していて、子がpropsとして使う
 
 # コンポーネント
@@ -59,3 +59,7 @@ export default () => (
     <Hello target="World" />
 );
 ```
+
+# トラブルシューティング
+## setIntervalがうまく使えない
+- 例えば `setInterval(this.hoge, 1000)` としている場合は、<br>`setInterval(() => this.plusOne(), 1000)`としてみる。
