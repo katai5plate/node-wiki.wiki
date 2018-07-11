@@ -20,3 +20,7 @@ react-static create
   typescript
 (Move up and down to reveal more choices)
 ```
+## きちんとnode_moduleが入らなかった場合は
+```coffee
+yarn install
+```
