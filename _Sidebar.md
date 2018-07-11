@@ -20,6 +20,7 @@
 - [Next.js](Next.js)
 - [create-react-app](React-create-react-app)
 - [react-bootstrap](React-bootstrap)
+- [react-static](React-static)
 - [Gatsby](Gatsby)
 ## その他
 - [nw.js](nw.js)
