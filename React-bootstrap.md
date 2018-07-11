@@ -68,6 +68,22 @@ export default () => (
     </div>
 );
 ```
+## グリッドシステム
+```jsx
+import { Grid, Row, Col } from 'react-bootstrap';
+
+export default () => (
+    <Grid>
+        <Row>
+            <Col sm={12}>
+                <div>
+                    <Hero items={works} />
+                </div>
+            </Col>
+        </Row>
+    </Grid>
+);
+```
 ## 公式リファレンス
 - [コンポーネント](https://react-bootstrap.github.io/components/alerts/)
 
