@@ -23,6 +23,7 @@
 - [react-static](React-static)
 - [Gatsby](Gatsby)
 ## その他
+- [Hugo](Hugo)
 - [nw.js](nw.js)
 # コーディングスキル
 - [非同期処理](非同期処理)
