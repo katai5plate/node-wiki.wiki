@@ -13,3 +13,7 @@ So I thought that I wanted to get Tweet using Twitter API.
 
 After creating the tool, I'd like to create another new tool referring to the feeling of using the API, but it is still undecided.
 ```
+
+# 読みかけ
+- 【2018年】TwitterのAPIに登録し、アクセスキー・トークンを取得する具体的な方法
+  - https://momokogumi.com/twitter-api
