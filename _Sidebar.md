@@ -38,6 +38,7 @@
 - [JSON関連](MV-JSON関連)
 # その他知識
 - [Git](Git)
+- [Vim](Vim)
 # 作業ログ
 ## YeSQL
 - [MySQLセットアップ](log-MySQLセットアップ)
