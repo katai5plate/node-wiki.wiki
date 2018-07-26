@@ -30,6 +30,7 @@
         const { bitmap } = SceneManager._scene[drawId];
         const { context } = bitmap;
         bitmap.clear();
+        // context.textBaseline = 'top'; // テキストの基準位置を左上にする
         draw(context);
     }
 })()
