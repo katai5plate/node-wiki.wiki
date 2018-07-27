@@ -140,6 +140,8 @@ export default class Parent extends React.Component {
 ```
 
 # トラブルシューティング
+## 'fs'がみつからない
+- Reactはブラウザで見るView部分を担当するものなので、fsは使えない。
 ## setIntervalやonイベントなどで関数がうまく参照されない
 - 例えば `setInterval(this.hoge, 1000)` としている場合は、<br>`setInterval(() => this.hoge(), 1000)`としてみる。
 ## `Element type is invalid: expected a string`...
