@@ -25,6 +25,7 @@
 ## その他
 - [Hugo](Hugo)
 - [nw.js](nw.js)
+- [工数見積](工数見積)
 # コーディングスキル
 - [非同期処理](非同期処理)
 - [Decorator](Decorator)
