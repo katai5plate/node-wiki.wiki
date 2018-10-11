@@ -30,6 +30,8 @@
 - [非同期処理](非同期処理)
 - [再帰関数](再帰関数)
 - [Decorator](Decorator)
+- [メソッドチェーン](メソッドチェーン)
+- [setInterval](setInterval)
 ## [React](React-コーディング)
 - [Next.js](Next.js)
 - [Decorator](Decorator)
