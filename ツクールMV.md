@@ -46,5 +46,6 @@ if (!SceneManager._scene[drawId]) {
 　↓↓↓
 ```js
 SceneManager._scene[drawId]
-  || SceneManager._scene.addChild(SceneManager._scene[drawId] = new Sprite(new Bitmap(width, height)))
+  || SceneManager._scene.addChild(SceneManager._scene[drawId]
+  = new Sprite(new Bitmap(width, height)))
 ```
