@@ -35,3 +35,17 @@
     }
 })()
 ```
+## これでもよさそう
+```js
+if (!SceneManager._scene[drawId]) {
+    SceneManager._scene[drawId] = new Sprite();
+    SceneManager._scene[drawId].bitmap = new Bitmap(width, height);
+    SceneManager._scene.addChild(SceneManager._scene[drawId]);
+}
+```
+↓
+```js
+SceneManager._scene[drawId] || SceneManager._scene.addChild(
+    SceneManager._scene[drawId] = new Sprite(new Bitmap(width, height))
+)
+```
