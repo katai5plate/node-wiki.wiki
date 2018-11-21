@@ -15,3 +15,18 @@
     setTimeout(tryit, 1000);
   }
 ```
+## 停止ボタンを押したらストップする
+```
+document.getElementById("stop").addEventListener("click", () => {
+  doStop = true
+});
+
+let doStop = false;
+const tryit = () => {
+  console.log(
+    doStop
+  )
+  doStop && clearInterval(timer);
+}
+const timer = setInterval(tryit, 1);
+```
