@@ -16,7 +16,7 @@
   }
 ```
 ## 停止ボタンを押したらストップする
-```
+```js
 document.getElementById("stop").addEventListener("click", () => {
   doStop = true
 });
